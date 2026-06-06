@@ -1,0 +1,6 @@
+{
+  "name": "Photo Sweeper",
+  "description": "Swipe left to send unwanted photos to the trash, and right to keep your favorites.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
